@@ -1,118 +1,96 @@
-# Iris Flower Classification Using Machine Learning
 
-## Project Overview
 
-This project focuses on classifying Iris flowers into three different species using supervised Machine Learning algorithms.
+# Datheon ML & Data Science Internship Projects
 
-The classification is performed using physical measurements of Iris flowers with Python and Scikit-learn.
+This repository contains my Machine Learning and Data Science internship projects completed using Python, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
 
-## Objective
+The projects demonstrate data preprocessing, exploratory data analysis, feature engineering, model training, evaluation, and model comparison.
 
-To develop and evaluate Machine Learning models that can accurately predict the species of an Iris flower based on its measurements.
+## Projects
 
-## Dataset
+### Task 1: Iris Flower Classification
 
-The Iris dataset contains 150 samples belonging to three species:
+**Objective:** Classify Iris flowers into their species using machine learning classification algorithms.
 
-- Setosa
-- Versicolor
-- Virginica
+**Key Work:**
+- Dataset exploration and preprocessing
+- Train-test split
+- Logistic Regression and Decision Tree models
+- Model evaluation using Accuracy, Precision, Recall, and F1-score
+- Performance comparison
 
-**Features:**
-- Sepal Length
-- Sepal Width
-- Petal Length
-- Petal Width
+**Reported Accuracy:** 93.33%
 
-**Target:** Species
+[View Iris Classification Notebook](notebooks/Iris_Classification.ipynb)
+
+[View Project README](README.md)
+
+### Task 2: California Housing Price Prediction
+
+**Objective:** Predict California housing prices using regression algorithms.
+
+**Key Work:**
+- Exploratory Data Analysis and correlation analysis
+- Missing value preprocessing
+- Feature engineering
+- Linear Regression, Ridge, Lasso, Random Forest, and Gradient Boosting
+- Model evaluation using MAE, RMSE, and R²
+- Random Forest hyperparameter tuning using RandomizedSearchCV
+- Feature importance analysis and sample predictions
+
+**Best Model:** Random Forest Regressor
+
+| Metric | Test Result |
+|---|---:|
+| MAE | 32,424.47 |
+| RMSE | 49,969.46 |
+| R² Score | 0.8116 |
+
+[View Housing Prediction Notebook](notebooks/Housing_Price_Prediction.ipynb)
+
+[View Housing Project README](HOUSING_README.md)
 
 ## Technologies Used
 
 - Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
 - Jupyter Notebook
+- Pandas & NumPy
+- Matplotlib & Seaborn
+- Scikit-learn
+- Joblib
+- Git & GitHub
 
-## Machine Learning Algorithms
-
-Two supervised Machine Learning algorithms were implemented:
-
-1. Logistic Regression
-2. Decision Tree Classifier
-
-## Project Workflow
-
-1. Importing required libraries
-2. Loading the dataset
-3. Exploratory Data Analysis (EDA)
-4. Data preprocessing
-5. Data visualization
-6. Correlation analysis
-7. Splitting data into training and testing sets
-8. Model training
-9. Model prediction
-10. Model evaluation
-11. Model comparison
-
-## Model Performance
-
-Both models achieved the following results on the test dataset:
-
-| Model | Accuracy | Precision | Recall | F1-Score |
-|---|---:|---:|---:|---:|
-| Logistic Regression | 93.33% | 93.33% | 93.33% | 93.33% |
-| Decision Tree | 93.33% | 93.33% | 93.33% | 93.33% |
-
-## Project Structure
+## Repository Structure
 
 ```text
 Datheon-ML-Data-Science-Internship/
 │
 ├── DATA/
-│   └── iris.csv
+│   └── housing.csv
 │
 ├── notebooks/
-│   └── Iris_Classification.ipynb
+│   ├── Iris_Classification.ipynb
+│   ├── Housing_Price_Prediction.ipynb
+│   └── models/              # Local saved model files
 │
-├── .gitignore
-└── README.md
+├── README.md
+└── HOUSING_README.md
 ```
 
-## How to Run the Project
+## Learning Outcomes
 
-1. Clone the repository:
+- Understanding supervised machine learning workflows
+- Data cleaning and preprocessing
+- Exploratory Data Analysis
+- Feature engineering
+- Classification and regression model development
+- Model evaluation and comparison
+- Hyperparameter tuning
+- GitHub project documentation and version control
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+## About
 
-2. Navigate to the project directory:
+Machine Learning & Data Science Internship Projects — Datheon
 
-```bash
-cd Datheon-ML-Data-Science-Internship
-```
+**GitHub Profile:** [MALHARI726](https://github.com/MALHARI726)
 
-3. Install the required libraries:
-
-```bash
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-```
-
-4. Open Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-5. Open `notebooks/Iris_Classification.ipynb` and run the cells.
-
-## Conclusion
-
-This project demonstrates how supervised Machine Learning algorithms can be used to solve a multi-class classification problem.
-
-Both Logistic Regression and Decision Tree achieved 93.33% accuracy, demonstrating effective classification of Iris flower species.
-
-The project provided practical experience in data analysis, visualization, model training, prediction, and performance evaluation.
